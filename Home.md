@@ -1,9 +1,13 @@
 Olá, este é um projeto que desenvolvi para uma Escola de Magia. Neste projeto, você poderá verificar se estaria apto a entrar na tão almejada Escola de Bruxos Hogwarts! Até o momento, as combinações de magia que estão funcionando são:
 
 Capacidade Mágica: Fogo; Habilidade: Controle de Elemento;
+
 Capacidade Mágica: Cura; Habilidade: Feitiço de Proteção;
+
 Capacidade Mágica: Transformação; Grau de Respeito pela Magia (1 a 10): Igual ou maior que 8;
+
 Capacidade Mágica: Ilusão; Adesão à Ética na Utilização dos Poderes (Sim/Não): Sim;
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
